@@ -1,0 +1,14 @@
+
+@import url("dev-login.css");
+
+.app_name_label {
+                  font-family: Arial, Helvetica, sans-serif; /* fallback fonts */
+                  font-size: 72px;                          /* or 72pt if you prefer */
+                  color: #000;                              /* black */
+                }
+
+.app_title_label{
+    font-family: Arial, Helvetica, sans-serif; /* fallback fonts */
+    font-size: 16px;                          /* or 72pt if you prefer */
+    color: #000;                              /* black */
+}
